@@ -1,0 +1,128 @@
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: var(--tipografiadelgada);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 24px;
+  color: #333;
+  max-width: 1200px;
+  margin: auto;
+}
+header{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+}
+header figure img{
+  max-width: 100px;
+}
+.contenedor1{
+  background-color: black;
+}
+.ancho {
+  max-width: 1200px;
+  margin: auto;
+}
+.margen{
+  padding: 15px;
+}
+.centrar{
+  text-align: center;
+}
+nav ul{
+  list-style: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+nav ul li a{
+  text-decoration: none;
+  color: #ffffff;
+  padding: 5px 30px;
+  display: inline-block;
+  border-bottom: 5px var(--colorgris) solid;
+
+}
+.btn_login{
+  color: rgb(0, 0, 0) ;
+  text-decoration: none;
+  background-color: white;
+  padding: 20px;
+  border-radius: 50px;
+}
+.menusandwich i{
+  display: none;
+  color: white;
+}
+.contenedorinformacion{
+  color: white;
+  background-color: black;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+}
+.btn_descargar{
+  text-decoration: none;
+  background-color: #5865f2;
+  padding: 10px;
+  border-radius: 20px;
+  margin-right: 15px;
+}
+.contenedorinformacion i{
+  margin-right: 5px;
+}
+.contenedorarticulos1{
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+.contenedorarticulos1 img{
+  width: 150px;
+}
+.contenedorarticulos2 img{
+  width: 150px;
+}
+.btn_dwl{
+  text-decoration: none;
+  padding: 10px;
+  color: white;
+  background-color: black;
+  border-radius: 50px;
+}
+.contenedorinfo1{
+  background-color: #f6f6f6;
+  margin: 50px;
+  text-align: center;
+  padding: 50px;
+  width: 41%;
+}
+.contenedorinfo2{
+  background-color: #f6f6f6;
+  margin: 50px;
+  text-align: left;
+  padding: 50px;
+  width: 100%;
+  
+}
+.contenedorfinal{
+  background-color: black;
+}
+.contenedorfinal1{
+color: white;
+}
+.contenedorfinal1 img{
+  max-width: 30px;
+}

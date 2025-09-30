@@ -1,0 +1,52 @@
+/* movil */
+@media (max-width: 480px) {
+  header{
+  text-align: center;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+nav ul li a{
+  display: none;
+}
+.btn_login{
+  display: none;
+}
+.menusandwich i{
+  display: flex;
+  display: inline-block;
+}
+header figure img{
+  max-width: 100px;
+  display: inline-block;
+}
+.contenedorinformacion{
+  color: white;
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 100px;
+  max-width: 480px;
+  font-size: 15px;
+}
+.imagenescritorio img{
+  max-width: 300px;
+  text-align: center;
+  margin: auto;
+}
+.btn_descargar{
+  text-decoration: none;
+  background-color: #5865f2;
+  padding: 10px;
+  border-radius: 20px;
+  margin-right: 15px;
+  
+}
+.contenedorarticulos1 img{
+  width: 100px;
+}
+
+}
